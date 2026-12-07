@@ -1,0 +1,13 @@
+{
+  "name": "hamdan-dairy-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp AI bot for Hamdan Dairy and Cheese",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "openai": "^4.77.0"
+  }
+}
